@@ -1,0 +1,23 @@
+# Java and Maven build output
+**/target/
+*.class
+*.log
+
+# IntelliJ settings
+.idea/
+*.iml
+
+# Frontend generated files
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
